@@ -41,7 +41,7 @@
     "babel-preset-env": "^1.7.0",
     "babel-preset-react": "^6.24.1",
     "expect": "^23.5.0",
-    "mocha": "^5.2.0",
+    "mocha": "^11.7.5",
     "react": "^16.4.2",
     "react-dom": "^16.4.2",
     "react-test-utils": "^0.0.1"
